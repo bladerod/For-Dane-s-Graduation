@@ -1,12 +1,143 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-    <link rel="stylesheet" href="style.css">
-</head>
-<body>
-    
-</body>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+  </head>
+  <body>
+    <main>
+      <div class="aboutme">
+        <div class="main-pic d-flex justify-content-center align-items-center vh-100">
+            <button
+                id="celebrateBtn"
+                style="background-color: #6F4E37;"
+                type="button"
+                class="btn text-white"
+                data-bs-toggle="modal"
+                data-bs-target="#exampleModal"
+            >
+                Click me!!
+            </button>
+        </div>
+        <!-- <div class="parent">
+          <div class="child1">
+            <img class="first" src="images/3.png" alt="" />
+          </div>
+          <div class="child2">
+            <img class="second" src="images/4.png " alt="" >
+          </div>
+        </div> -->
+      </div>
+
+      <!-- Modal -->
+      <div
+        class="modal fade modal-fade"
+        id="exampleModal"
+        tabindex="-1"
+        aria-labelledby="exampleModalLabel"
+        aria-hidden="true"
+      >
+        <div class="modal-dialog">
+          <div class="modal-content">
+            <div class="modal-header">
+              <h1 class="modal-title fs-5" id="exampleModalLabel">Message!</h1>
+              <div class="aso">
+                <img src="images/aso.png" alt="">
+              </div>
+              <div class="aso-rizz">
+                <img src="images/asong may rizz.png" alt="">
+              </div>
+              <div class="hamster">
+                <img src="images/hamster.png" alt="">
+              </div>
+              <div class="unggoy-ulit">
+                <img src="images/unggoy ulit.png" alt="">
+              </div>
+              <div class="unggoy">
+                <img src="images/unggoy.png" alt="">
+              </div>
+              <div class="pic1">
+                <img src="images/1.png" alt="">
+              </div>
+              <div class="pic2">
+                <img src="images/2.png" alt="">
+              </div>
+            </div>
+            <div class="modal-body">
+              <p>
+                &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Hello
+                <b> Dane,</b>Congratulationnnsssss. Kung binabasa mo 'to, siguro
+                graduate kana at ready ng sumasak sa susunod na hamon ng buhay.
+                Goodluck sa mga pag hahanap ng trabahoooooooo, kung wala ka pang
+                nahahanap ngayon, basta lagi mo lang iisipin na nandito lang ako
+                if you ever need my help. Kilala mo naman ako na i am one call
+                away. Sana ang wish ko lang is sana mag tagumpay tayo sa buhay
+                at matupad natin yung mga pangarap natin ng sabay, kung hindi
+                man sabay, i will still wish you to achieve your goal kahit wala
+                ako :). Anyway Congratulation ulit at naway patnubayan tayo ng
+                panginoon sa buhay na ating tatahakin. Goodluck my Future LPT.
+              </p>
+            </div>
+            <div class="modal-footer">
+              <button
+                type="button"
+                class="btn btn-secondary"
+                data-bs-dismiss="modal"
+              >
+                Close
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <script
+      src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"
+      integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r"
+      crossorigin="anonymous"
+    ></script>
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.min.js"
+      integrity="sha384-G/EV+4j2dNv+tEPo3++6LCgdCROaejBqfUeNjuKAiuXbjrxilcCdDz6ZAVfHWe1Y"
+      crossorigin="anonymous"
+    ></script>
+    <!-- Confetti Library -->
+<script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
+
+<script>
+document.getElementById("celebrateBtn").addEventListener("click", () => {
+    setTimeout(() => {
+        const duration = 6000;
+        const end = Date.now() + duration;
+
+        const interval = setInterval(() => {
+            if (Date.now() > end) {
+                clearInterval(interval);
+                return;
+            }
+
+            confetti({
+                particleCount: 150,
+                spread: 150,
+                zIndex: 99999,
+                origin: {
+                    x: Math.random(),
+                    y: Math.random() * 0.5
+                }
+            });
+
+        }, 250);
+    }, 3000);
+});
+</script>
+  </body>
 </html>
